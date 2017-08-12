@@ -1,6 +1,15 @@
 # Supported Platforms and Chosen Framework
 
-TBD
+**Platforms**
+
+Web (Browser)
+iOS, Android mobile (TBD)
+
+**Frameworks**
+
+Front-end: Vue
+
+Back-end: Meteor
 
 # Project Requirements
 
